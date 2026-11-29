@@ -25,7 +25,7 @@ jobs:
           node-version: 26.13.1
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      # ponytail: solo ESLint; oxlint (pnpm lint) falla por carousel.tsx, usar `pnpm lint` al corregirlo
-      - run: pnpm lint:eslint
+      # oxlint + eslint
+      - run: pnpm lint
       # astro check + astro build
       - run: pnpm build
