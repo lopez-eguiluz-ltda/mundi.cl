@@ -3,7 +3,7 @@
   "type": "module",
   "author": "Felipe González Alarcón",
   "description": "Sitio web - Mundi.cl",
-  "version": "2.0.14",
+  "version": "2.0.15",
   "scripts": {
     "dev": "astro dev --host",
     "format": "prettier --write ./src",
@@ -37,7 +37,7 @@
     "tailwind-animations": "1.0.2",
     "tailwind-merge": "3.7.1"
   },
-  "packageManager": "pnpm@11.1.1",
+  "packageManager": "pnpm@12.23.0",
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/sitemap": "3.7.6",
