@@ -37,7 +37,6 @@
     "tailwind-animations": "1.0.2",
     "tailwind-merge": "3.7.1"
   },
-  "packageManager": "pnpm@11.1.1",
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/sitemap": "3.7.6",
@@ -52,9 +51,9 @@
     "eslint": "9.39.4",
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-astro": "1.7.0",
-    "eslint-plugin-oxlint": "^1.95.0",
-    "eslint-plugin-react": "^7.37.5",
-    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-oxlint": "1.95.0",
+    "eslint-plugin-react": "7.37.5",
+    "eslint-plugin-react-hooks": "7.1.1",
     "globals": "17.14.0",
     "oxlint": "1.95.0",
     "prettier": "3.10.1",
