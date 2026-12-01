@@ -15,13 +15,11 @@ const ServiceCarousel = () => {
   const services: string[] = [
     'Nutrición',
     'Medicina',
-    'Kinesiología',
     'T. Ocupacional',
     'Psicología',
     'Fonoaudiología',
     'Psicopedagogía',
     'Neurología',
-    'Pediatría',
   ]
 
   const [speed, setSpeed] = useState(1.5)
