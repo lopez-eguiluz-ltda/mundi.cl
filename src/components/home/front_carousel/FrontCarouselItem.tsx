@@ -2,17 +2,17 @@ import { CarouselItem } from '@components/common/ui/carousel'
 import type { CarouselItemType } from '@utils/types'
 
 const FrontCarouselItem = ({ item }: { item: CarouselItemType }) => (
-  <CarouselItem className="relative select-none">
+  <CarouselItem className="relative flex select-none">
     <img
       src={item.image.src}
       alt="Home"
       loading="eager"
-      className="h-[80vh] w-full rounded-b-3xl object-cover opacity-90 blur-sm"
+      className="absolute inset-0 h-full w-full rounded-b-3xl object-cover opacity-90 blur-sm"
       draggable={false}
     />
     <div className="absolute inset-0 rounded-b-3xl bg-gradient-to-br from-primary-normal to-transparent opacity-100"></div>
 
-    <div className="absolute top-0 left-0 flex h-full w-full flex-col items-center justify-center p-10 sm:p-20 lg:items-start lg:p-32 xl:p-40">
+    <div className="relative flex min-h-[80vh] w-full flex-col items-center justify-center px-10 py-28 sm:px-20 lg:items-start lg:px-32 xl:px-40">
       <h2 className="my-6 animate-fade-in-right rounded-3xl border-[1px] px-5 py-1 text-center text-xs font-semibold text-white animate-delay-200 animate-duration-slower sm:text-sm md:text-left md:text-base lg:text-lg">
         {item.header}
       </h2>
