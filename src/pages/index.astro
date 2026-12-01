@@ -9,6 +9,21 @@ import ServiceSection from '@components/home/services/ServiceSection.astro'
 import SvgSection from '@components/home/svg_patterns/SvgSection.astro'
 import TeamSection from '@components/home/team/TeamSection.astro'
 import BaseLayout from '@layouts/BaseLayout.astro'
+import carouselItems from '@utils/carouselSeed'
+import { getImage } from 'astro:assets'
+
+// Las portadas se muestran desenfocadas: basta baja calidad y hasta 1600px
+const slides = await Promise.all(
+  carouselItems.map(async ({ image, ...item }) => {
+    const { src, srcSet } = await getImage({
+      src: image,
+      width: 1600,
+      widths: [640, 1024, 1600],
+      quality: 60,
+    })
+    return { ...item, src, srcSet: srcSet.attribute }
+  })
+)
 ---
 
 <BaseLayout>
@@ -17,7 +32,7 @@ import BaseLayout from '@layouts/BaseLayout.astro'
   <NavSection client:load />
 
   <!-- Carousel principa & footer -->
-  <FrontCarousel client:load />
+  <FrontCarousel slides={slides} client:load />
   <FooterCarousel />
 
   <!-- Carousel de servicios -->

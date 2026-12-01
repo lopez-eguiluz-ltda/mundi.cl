@@ -1,10 +1,13 @@
 import { CarouselItem } from '@components/common/ui/carousel'
-import type { CarouselItemType } from '@utils/types'
+import type { CarouselSlideType } from '@utils/types'
 
-const FrontCarouselItem = ({ item }: { item: CarouselItemType }) => (
+const FrontCarouselItem = ({ item, isFirst }: { item: CarouselSlideType; isFirst: boolean }) => (
   <CarouselItem className="relative flex select-none">
     <img
-      src={item.image.src}
+      src={item.src}
+      srcSet={item.srcSet}
+      sizes="100vw"
+      fetchPriority={isFirst ? 'high' : 'low'}
       alt="Home"
       loading="eager"
       className="absolute inset-0 h-full w-full rounded-b-3xl object-cover opacity-90 blur-sm"

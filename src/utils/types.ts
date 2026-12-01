@@ -36,3 +36,8 @@ export type CarouselItemType = {
   subtitle: string
   image: ImageMetadata
 }
+
+export type CarouselSlideType = Omit<CarouselItemType, 'image'> & {
+  src: string
+  srcSet: string
+}

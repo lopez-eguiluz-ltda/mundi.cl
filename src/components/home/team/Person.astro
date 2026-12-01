@@ -22,6 +22,8 @@ const { name, position, photo, socials } = Astro.props
     >
       <Image
         src={photo}
+        widths={[256, 512, 768]}
+        sizes="256px"
         alt={`Foto perfil ${name}`}
         loading="lazy"
         decoding="async"
