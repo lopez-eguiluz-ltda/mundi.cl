@@ -11,6 +11,9 @@ import sitemap from "@astrojs/sitemap";
 export default defineConfig({
   site: "https://www.mundi.cl",
 
+  // Astro 7 usa 'jsx' por defecto, que elimina los espacios entre elementos en líneas distintas
+  compressHTML: true,
+
   vite: {
     plugins: [tailwindcss()],
   },

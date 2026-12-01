@@ -2,10 +2,9 @@ import Autoplay from 'embla-carousel-autoplay'
 
 import FrontCarouselItem from './FrontCarouselItem'
 import { Carousel, CarouselContent } from '@components/common/ui/carousel'
-import carouselItems from '@utils/carouselSeed'
-import type { CarouselItemType } from '@utils/types'
+import type { CarouselSlideType } from '@utils/types'
 
-const FrontCarousel = () => {
+const FrontCarousel = ({ slides }: { slides: CarouselSlideType[] }) => {
   return (
     <section>
       <Carousel
@@ -23,8 +22,8 @@ const FrontCarousel = () => {
         ]}
       >
         <CarouselContent>
-          {carouselItems.map((carouselItem: CarouselItemType) => (
-            <FrontCarouselItem item={carouselItem} key={carouselItem.header} />
+          {slides.map((slide, index) => (
+            <FrontCarouselItem item={slide} isFirst={index === 0} key={slide.header} />
           ))}
         </CarouselContent>
       </Carousel>

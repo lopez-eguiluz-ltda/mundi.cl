@@ -1,16 +1,11 @@
-import { FaBaby, FaAppleWhole, FaUserDoctor, FaPuzzlePiece } from 'react-icons/fa6'
+import { FaAppleWhole, FaUserDoctor, FaPuzzlePiece } from 'react-icons/fa6'
 import { GiHand } from 'react-icons/gi'
-import { MdOutlinePersonalInjury } from 'react-icons/md'
 import { RiMentalHealthFill, RiSpeakFill } from 'react-icons/ri'
 import { LuBrain } from 'react-icons/lu'
 
 import type { NavService, Service } from './types'
 
 const navServicesChild: NavService[] = [
-  {
-    name: 'Pediatría ambulatoria',
-    description: 'Control niño sano y urgencias pediátricas',
-  },
   {
     name: 'Neurología',
     description: 'Diagnóstico y seguimiento de trastornos del neurodesarrollo.',
@@ -47,11 +42,6 @@ const navServicesAdult: NavService[] = [
     description: 'Evaluación y diagnóstico de enfermedades, licencia médica.',
   },
   {
-    name: 'Kinesiología',
-    description:
-      'Evaluación, diagnóstico y rehabilitación de trastornos musculoesqueléticos. Reintegro deportivo',
-  },
-  {
     name: 'Nutrición',
     description:
       'Nutrición consciente y pautas alimentarias en: Alergias alimentarias, vegetarianismo, veganismo, enfermedad celiaca.',
@@ -69,16 +59,6 @@ const navServicesAdult: NavService[] = [
 ]
 
 const detailServices: Service[] = [
-  {
-    icon: FaBaby,
-    service: 'Pediatría',
-    descriptions: [
-      'Pro lactancia materna',
-      'Pro crianza respetuosa',
-      'Asesores de BLW',
-      'Uso racional de medicamentos',
-    ],
-  },
   {
     icon: FaAppleWhole,
     service: 'Nutrición',
@@ -118,16 +98,6 @@ const detailServices: Service[] = [
     icon: FaUserDoctor,
     service: 'Medicina General',
     descriptions: ['Medicina ortomolecular', 'Fitoterapia clínica'],
-  },
-  {
-    icon: MdOutlinePersonalInjury,
-    service: 'Kinesiología',
-    descriptions: [
-      'Rehabilitación musculoesquelética',
-      'Reintegro deportivo',
-      'Masoterapia, crioterapia & ultrasonido',
-      'Electroestimulación',
-    ],
   },
   {
     icon: FaPuzzlePiece,
