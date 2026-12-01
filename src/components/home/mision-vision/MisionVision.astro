@@ -1,54 +1,79 @@
 ---
 import { GoGoal } from 'react-icons/go'
 import { BsPersonArmsUp } from 'react-icons/bs'
+import { PiStarFourFill } from 'react-icons/pi'
 ---
 
+<!-- Misión & Visión -->
 <section class="w-full py-10 select-none md:py-12">
   <div
-    class="mx-10 flex flex-col justify-center gap-10 rounded-3xl bg-white p-5 shadow-lg select-none md:mx-20 md:p-10"
+    class="mx-10 flex flex-col gap-8 rounded-3xl bg-white p-5 shadow-lg md:mx-20 md:gap-10 md:p-10"
   >
-    <div class="flex flex-col gap-5">
-      <h2
-        class="w-fit rounded-3xl border-[1px] border-accent-normal px-3 py-1 text-sm font-semibold text-accent-normal"
+    <div class="flex flex-col items-start gap-4">
+      <p
+        class="rounded-3xl border-[1px] border-accent-normal px-3 py-1 text-sm font-semibold text-accent-normal"
       >
         Misión & Visión
-      </h2>
-
-      <p class="text-sm text-pretty text-cgray sm:text-base">
-        En nuestro Centro Multidisciplinario para el Neurodesarrollo Infantojuvenil, nos mueve el
-        compromiso de acompañar con calidez y profesionalismo a niños, niñas, adolescentes y sus
-        familias. Nuestra misión y visión expresan el propósito que guía cada paso: ofrecer un
-        espacio seguro, humano y basado en la evidencia, donde cada persona sea acogida, comprendida
-        y valorada en su individualidad.
       </p>
+
+      <div class="grid w-full gap-4 lg:grid-cols-2 lg:items-baseline lg:gap-1.5">
+        <h2 class="text-2xl font-bold md:text-4xl 2xl:text-6xl">Lo que nos mueve</h2>
+
+        <p
+          class="max-w-prose text-sm text-pretty text-cgray sm:text-base lg:ml-12 xl:text-lg 2xl:text-xl"
+        >
+          En nuestro Centro Multidisciplinario para el Neurodesarrollo Infantojuvenil, nos mueve el
+          compromiso de acompañar con calidez y profesionalismo a niños, niñas, adolescentes y sus
+          familias. Nuestra misión y visión expresan el propósito que guía cada paso: ofrecer un
+          espacio seguro, humano y basado en la evidencia, donde cada persona sea acogida,
+          comprendida y valorada en su individualidad.
+        </p>
+      </div>
     </div>
 
-    <div class="mx-auto flex flex-col gap-5 md:gap-10 lg:max-w-4xl lg:flex-row">
+    <!-- Dos mitades separadas por una ranura, como los hemisferios del logo -->
+    <div class="relative grid gap-1.5 lg:grid-cols-2">
       <div
-        class="flex flex-col items-center gap-3 rounded-3xl border-[1.7px] border-cgray/30 p-3 py-10 md:px-10 lg:w-1/2"
+        class="flex flex-col items-start gap-4 rounded-3xl rounded-tl-[5rem] bg-accent-normal/15 p-8 pt-12 min-[1920px]:flex-row min-[1920px]:gap-8 md:p-12 lg:rounded-tl-[8rem] lg:pl-20"
       >
-        <GoGoal className="h-20 w-20 text-accent-normal/90" />
-        <h2 class="text-2xl font-bold">Misión</h2>
-        <p class="text-center text-xs leading-relaxed text-pretty italic sm:text-sm">
-          "Brindar un espacio de evaluación y terapia integral para personas autistas y sus
-          familias, ofreciendo un enfoque interdisciplinario basado en la evidencia. Acompañamos a
-          cada familia con calidez, compromiso y profesionalismo, asegurando que no estén solas en
-          su camino."
-        </p>
+        <div class="rounded-full bg-accent-normal p-3 text-white min-[1920px]:p-5">
+          <GoGoal size={32} aria-hidden="true" />
+        </div>
+        <div class="flex flex-col gap-4">
+          <h3 class="text-2xl font-bold 2xl:text-3xl">Misión</h3>
+          <p
+            class="max-w-prose text-sm leading-relaxed text-pretty text-cgray sm:text-base xl:text-lg 2xl:text-xl"
+          >
+            Brindar un espacio de evaluación y terapia integral para personas autistas y sus
+            familias, ofreciendo un enfoque interdisciplinario basado en la evidencia. Acompañamos a
+            cada familia con calidez, compromiso y profesionalismo, asegurando que no estén solas en
+            su camino.
+          </p>
+        </div>
       </div>
 
       <div
-        class="flex flex-col items-center gap-3 rounded-3xl border-[1.7px] border-cgray/30 px-3 py-10 md:px-10 lg:w-1/2"
+        class="flex flex-col items-start gap-4 rounded-3xl rounded-br-[5rem] bg-primary-normal/15 p-8 pb-12 min-[1920px]:flex-row min-[1920px]:gap-8 md:p-12 lg:rounded-tr-[8rem] lg:rounded-br-3xl lg:pr-20"
       >
-        <BsPersonArmsUp className="h-20 w-20 text-accent-normal/90" />
-        <h2 class="text-2xl font-bold">Visión</h2>
-        <p class="text-center text-xs leading-relaxed text-pretty italic sm:text-sm">
-          "Ser el centro de referencia en La Serena para la evaluación y el acompañamiento de
-          personas autistas y sus familias, destacándonos por nuestra atención integral, calidez
-          humana y excelencia profesional. Aspiramos a expandir nuestro impacto mediante la
-          educación y la concienciación sobre el autismo, contribuyendo a una sociedad más inclusiva
-          y comprensiva."
-        </p>
+        <div class="rounded-full bg-primary-normal p-3 text-white min-[1920px]:p-5">
+          <BsPersonArmsUp size={32} aria-hidden="true" />
+        </div>
+        <div class="flex flex-col gap-4">
+          <h3 class="text-2xl font-bold 2xl:text-3xl">Visión</h3>
+          <p
+            class="max-w-prose text-sm leading-relaxed text-pretty text-cgray sm:text-base xl:text-lg 2xl:text-xl"
+          >
+            Ser el centro de referencia en La Serena para la evaluación y el acompañamiento de
+            personas autistas y sus familias, destacándonos por nuestra atención integral, calidez
+            humana y excelencia profesional. Aspiramos a expandir nuestro impacto mediante la
+            educación y la concienciación sobre el autismo, contribuyendo a una sociedad más
+            inclusiva y comprensiva.
+          </p>
+        </div>
+      </div>
+
+      <div class="absolute top-0 right-0 hidden text-primary-light lg:block" aria-hidden="true">
+        <PiStarFourFill size={28} />
       </div>
     </div>
   </div>
