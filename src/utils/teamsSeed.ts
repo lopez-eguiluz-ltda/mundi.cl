@@ -12,6 +12,7 @@ import francisca_perez from '@assets/images/equipo/francisca_perez.webp'
 import gabriela_pereira from '@assets/images/equipo/gabriela_pereira.webp'
 import jael_bitran from '@assets/images/equipo/jael_bitran.webp'
 import margarita_pena from '@assets/images/equipo/margarita_pena.webp'
+import javiera_norambuena from '@assets/images/equipo/javiera_norambuena.webp'
 
 export const teams: TeamType[] = [
   {
@@ -95,6 +96,13 @@ export const teams: TeamType[] = [
     name: 'Margarita Peña',
     position: 'Neurología Infantil',
     photo: margarita_pena,
+    socialLink: [],
+  },
+
+  {
+    name: 'Javiera Norambuena',
+    position: 'Terapia Ocupacional',
+    photo: javiera_norambuena,
     socialLink: [],
   },
 ]
